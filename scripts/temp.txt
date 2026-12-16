@@ -2,5 +2,5 @@
 <TITLE>302 Moved</TITLE></HEAD><BODY>
 <H1>302 Moved</H1>
 The document has moved
-<A HREF="https://www.google.com/sorry/index?continue=https://www.youtube.com/watch%3Fv%3DtSqlxYrURAQ&amp;q=EgQDKp3BGKuGi9kGIjCRb9YIk70gJ3ueF9azHPVpoeAdCSZFxcsrDD-_Qmq_611GmUVAd7vG2q9NdA98XVIyAnJSWgFDYLLJ-6Pi_4SDdA">here</A>.
+<A HREF="https://www.google.com/sorry/index?continue=https://www.youtube.com/watch%3Fv%3DtSqlxYrURAQ&amp;q=EgQDKp1eGM7JjNkGIjBqrQZSg8Cn4b_YRe9GPlFERpsVhWqPgKG7oUwN7VpQG1-Ke7L3_jqf2G2ZwWDjAB8yAnJSWgFDYOHB8_TcwO31tQE">here</A>.
 </BODY></HTML>
